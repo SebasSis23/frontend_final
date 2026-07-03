@@ -1,0 +1,41 @@
+.welcome-screen {
+  background-color: #000;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.school-logo-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #222;
+  color: #aaa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  border: 2px solid #dfb119;
+}
+.welcome-title {
+  color: #dfb119;
+  font-family: 'Impact', sans-serif;
+  font-size: 3.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+}
+.enter-btn {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 8px 24px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.enter-btn:hover {
+  background: #fff;
+  color: #000;
+}

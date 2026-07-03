@@ -1,0 +1,75 @@
+.site-header {
+  width: 100%;
+  height: 140px;
+  background-image: url('../assets/fuego.jpg'); 
+  background-size: cover;
+  background-position: center;
+  border-bottom: 5px solid #dfb119;
+  position: relative;
+  overflow: hidden;
+}
+
+.header-overlay {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main-logo-text {
+  color: #dfb119;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 4rem;
+  letter-spacing: 4px;
+  margin: 0;
+  line-height: 1;
+  text-shadow: 3px 3px 0px #000, -1px -1px 0px #000, 1px -1px 0px #000, -1px 1px 0px #000;
+}
+
+.subtitle-row {
+  display: flex;
+  gap: 25px;
+  margin-top: 8px;
+  align-items: center;
+}
+
+.gold-text {
+  color: #fff;
+  font-family: 'Impact', sans-serif;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 2px #000;
+}
+
+.location-text {
+  color: #000;
+  background: #dfb119;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  padding: 3px 12px;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  border-radius: 2px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.tiger-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.tiger-img {
+  height: 115%; 
+  object-fit: contain;
+  filter: drop-shadow(3px 3px 5px rgba(0,0,0,0.7));
+}

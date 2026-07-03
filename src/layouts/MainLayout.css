@@ -1,0 +1,38 @@
+.main-layout-container {
+  min-height: 100vh;
+  background-color: #000;
+  background-image: url('../assets/fuego.jpg'); 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  padding: 40px 20px; 
+}
+
+.main-layout-container > div:not(.snow-container) {
+  width: 100%;
+  max-width: 1200px; 
+  background-color: #000; 
+  box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.8); 
+  display: flex;
+  flex-direction: column;
+}
+
+.workspace {
+  display: flex;
+  flex: 1;
+  padding: 15px;
+  gap: 15px;
+  background-color: #000; 
+}
+
+.center-content {
+  flex: 1;
+  background: #fbfbf9; 
+  border: 3px solid #10324b;
+  border-radius: 4px;
+  padding: 20px;
+  min-height: 550px;
+}

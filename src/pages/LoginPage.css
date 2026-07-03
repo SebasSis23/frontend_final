@@ -1,0 +1,99 @@
+.login-crud-container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.login-crud-content {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.login-crud-container .form-section {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.login-crud-container .form-section h3 {
+  color: #10324b;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 5px;
+}
+
+.login-crud-container .form-group {
+  margin-bottom: 14px;
+}
+
+.login-crud-container .form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.login-crud-container .form-group input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.login-crud-container .form-group input:focus {
+  outline: none;
+  border-color: #10324b;
+  box-shadow: 0 0 0 2px rgba(16, 50, 75, 0.1);
+}
+
+.login-crud-container .form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.login-crud-container .btn-submit {
+  flex: 1;
+  background-color: #10324b;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-crud-container .btn-submit:hover {
+  opacity: 0.9;
+}
+
+.login-crud-container .btn-cancel {
+  background-color: #64748b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-crud-container .table-section {
+  flex: 2;
+  min-width: 500px;
+}
+
+.login-crud-container .table-section h3 {
+  color: #10324b;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}

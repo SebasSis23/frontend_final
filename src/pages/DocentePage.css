@@ -1,0 +1,178 @@
+.docente-container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.modulo-title {
+  color: #10324b;
+  font-size: 1.6rem;
+  font-weight: bold;
+  border-bottom: 2px solid #dfb119; 
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.docente-content {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap; 
+}
+
+.docente-container .form-section {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f8fafc; 
+  border: 1px solid #cbd5e1;
+  padding: 20px;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.docente-container .form-section h3 {
+  color: #10324b;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 5px;
+}
+
+.docente-container .form-group {
+  margin-bottom: 14px;
+}
+
+.docente-container .form-group label {
+  display: block;
+  font-weight: bold;
+  font-size: 0.85rem;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.docente-container .form-group input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.docente-container .form-group input:focus {
+  outline: none;
+  border-color: #10324b;
+  box-shadow: 0 0 0 2px rgba(16, 50, 75, 0.1);
+}
+
+.docente-container .form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.docente-container .btn-submit {
+  flex: 1;
+  background-color: #10324b; 
+  color: white;
+  border: none;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.docente-container .btn-submit:hover {
+  opacity: 0.9;
+}
+
+.docente-container .btn-cancel {
+  background-color: #64748b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.docente-container .btn-cancel:hover {
+  background-color: #475569;
+}
+
+.docente-container .table-section {
+  flex: 2;
+  min-width: 500px;
+}
+
+.docente-container .table-section h3 {
+  color: #10324b;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.medinaceli-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.medinaceli-table th {
+  background-color: #10324b;
+  color: white;
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: bold;
+  border: 1px solid #0f2738;
+}
+
+.medinaceli-table td {
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  color: #1e293b;
+  background-color: #ffffff;
+}
+
+.medinaceli-table tbody tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+.text-center {
+  text-align: center;
+  color: #64748b;
+  font-style: italic;
+}
+
+.btn-edit {
+  background-color: #dfb119; /* Dorado */
+  color: #10324b;
+  border: none;
+  padding: 5px 10px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.btn-edit:hover {
+  background-color: #c99e12;
+}
+
+.btn-delete {
+  background-color: #ef4444; /* Rojo */
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  font-weight: bold;
+  font-size: 0.8rem;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #dc2626;
+}
